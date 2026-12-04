@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HillCraft Aviation Hub | Explore the world of Aviation</title>
+
+    <link rel="stylesheet" href="aviation-design.css">
+</head>
+
+<body>
+
+    <!--Website Header-->
+    <header>
+        <h1>HillCraft Aviation Hub</h1>
+
+        <p>Welcome to the fascinating world of aviation.</p>
+
+        <!--Main Navigation-->
+        
+        <nav>
+
+    
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#aircraft">Aircraft Gallery</a></li>
+        <li><a href="#explore">Explore Aviation</a></li>
+        <li><a href="#facts">Aviation Facts</a></li>
+        <li><a href="#quiz">Aviation Quiz</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+        </nav>
+    </header>
+
+    <!--Main Website Content-->
+    <main>
+
+        <!--Home Section-->
+        <section id="home" class="hero">
+
+            <h2>Discover the World of Aviation</h2>
+            
+            <p>
+                From commercial airliners to military aircraft,
+                explore the technology, science and excitement
+                that make flight possible.
+            </p>
+
+            <a href="#aircraft">Explore Aircraft</a>
+        </section>
+
+        <!--Aircraft Gallery Section-->
+        <section id="aircraft">
+            <h2>Aircraft Gallery</h2>
+            <p>Discover different aircraft from around the world.</p>
+            
+            <div class="aircraft-container">
+
+                <div class="aircraft-card">
+                    <img src="aircraft_gallery/boeing-787.jpg" alt="Boeing 787 Dreamliner">
+                    <h3>Boeing 787 Dreamliner</h3>
+                    <p>A modern commercial aircraft designed for long-distance travel.</p>
+                </div>
+
+                <div class="aircraft-card">
+                    <img src="aircraft_gallery/airbus-a350.jpg" alt="Airbus A350">
+                    <h3>Airbus A350</h3>
+                    <p>A wide-body aircraft known for its efficiency and advanced technology.</p>
+                </div>
+
+                <div class="aircraft-card">
+                    <img src="aircraft_gallery/fighter-jet.jpg" alt="Military fighter jet">
+                    <h3>Fighter Aircraft</h3>
+                    <p>Military aircraft designed for air defence and combat missions.</p>
+                </div>
+
+                <div class="aircraft-card">
+                    <img src="aircraft_gallery/private-jet.jpg" alt="Private business jet">
+                    <h3>Private Aviation</h3>
+                    <p>Aircraft providing flexible and personalised air transportation.</p>
+                </div>
+            </div>
+        </section>
+
+        <!--Explore Aviation Section-->
+        <section id="explore">
+            <h2>Explore Different Aviation Sectors</h2>
+            <p>Learn about commercial, military and private aviation.</p>
+
+            <div class="aviation-categories">
+
+                <div class="category-card">
+                    <h3>Commercial Aviation</h3>
+                    <p>Discover the aircraft and airlines connecting people across the world.</p>
+                </div>
+
+                <div class="category-card">
+                    <h3>Military Aviation</h3>
+                    <p>Explore military aircraft, defence technology and aerial operations.</p>
+                </div>
+
+                <div class="category-card">
+                    <h3>Private Aviation</h3>
+                    <p>Learn about private aircraft and personalised air transportation.</p>
+                </div>
+            </div>
+        </section>
+
+        <!--Aviation Facts Section-->
+        <section id="facts">
+            <h2>Did You Know?</h2>
+
+            <div class="fact-card">
+                <h3>The Speed of Sound</h3>
+
+                <p>
+                    At the sea level under standard atmospheric conditions,
+                    the speed of sound is appproximately 1,225 km/h at sea level
+under standard atmospheric conditions (15°C).
+                </p>
+            </div>
+
+            <div class="fact-card">
+
+                <h3>Commercial Aviation</h3>
+
+                <p>
+                    Modern aircraft can travel thousands
+                    of kilometres without stopping.
+                </p>
+            </div>
+
+            <div class="fact-card">
+
+                <h3>Aircraft Navigation</h3>
+
+                <p>
+                    Pilots use navigation systems, instruments and
+                    air traffic control to operate aircraft safely.
+                </p>
+            </div>
+            
+        </section>
+
+        <!--Aviation Quiz Section-->
+        <section id="quiz">
+            <h2>Test Your Aviation Knowledge</h2>
+            <p>Which aircraft manufacturer produces the Boeing 787 Dreamliner?</p>
+
+            <button onclick="checkAnswer('Boeing')">Boeing</button>
+
+            <button onclick="checkAnswer('Airbus')">Airbus</button>
+
+            <button onclick="checkAnswer('Embraer')">Embraer</button>
+
+            <p id="quiz-result"></p>
+        </section>
+
+        <!--Contact Section-->
+        <section id="contact">
+
+            <h2>Get in Touch</h2>
+
+            <p>Have questions or suggestions? We'd love to hear from you.</p>
+
+            <form id="contact-form">
+                <label for="visitor-name">Your Name:</label>
+                <input type="text" id="visitor-name" name="visitor-name" autocomplete="name" required>
+
+                <label for="visitor-email">Your Email:</label>
+                <input type="email" id="visitor-email" name="visitor-email" autocomplete="email" required>
+
+                <label for="visitor-message">Your Message:</label>
+                <textarea id="visitor-message" name="visitor-message" rows="4" required></textarea>
+
+                <p id="character-count">0 characters</p>
+
+                <button type="submit">Send Message</button>
+            </form>
+
+            <p id="form-result"></p>
+
+        </section>
+    </main>
+
+    <!--Website Footer-->
+    <footer>
+        <p>&copy; 2026 HillCraft Aviation Hub. All rights reserved.</p>
+    </footer>
+
+    <script src="aviation-interactions.js"></script>
+    
+</body>
+</html>

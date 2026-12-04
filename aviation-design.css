@@ -1,0 +1,328 @@
+
+/* GENERAL PAGE STYLING */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background:
+        radial-gradient(circle at 15% 20%, rgba(37, 99, 235, 0.08), transparent 35%),
+        radial-gradient(circle at 85% 75%, rgba(147, 51, 234, 0.06), transparent 35%),
+        #0f172a;
+
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Main Website Layout */
+
+header,
+main,
+footer {
+    width: 92%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+/* Headings and Paragraphs */
+
+h1 {
+    color: white;
+    text-align: center;
+}
+
+h2 {
+    color: #bfdbfe;
+    text-align: center;
+}
+
+h3 {
+    color: #93c5fd;
+}
+
+p {
+    color: #e2e8f0;
+}
+
+
+/* NAVIGATION STYLING */
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    list-style: none;
+    padding: 0;
+}
+
+nav {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+
+    padding: 5px 20px;
+    margin: 20px auto;
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    width: fit-content;
+    max-width: 100%;
+}
+
+nav a {
+    color: #fbbf24;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+
+/* GENERAL SECTION LAYOUT*/
+
+main > section {
+    width: 100%;
+    margin: 40px auto;
+}
+
+
+/* HOME SECTION */
+
+#home {
+    text-align: center;
+}
+
+
+/* AIRCRAFT GALLERY */
+
+/* Gallery Container */
+
+.aircraft-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Individual Aircraft Cards */
+
+.aircraft-card {
+    flex: 1 1 250px;
+    max-width: 350px;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+
+    padding: 20px;
+    transition: transform 0.3s ease;
+}
+
+/* Aircraft Images */
+
+.aircraft-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Aircraft Card Text */
+
+.aircraft-card h3 {
+    color: #93c5fd;
+}
+
+.aircraft-card p {
+    color: #e2e8f0;
+}
+
+/* Hover Effect */
+
+.aircraft-card:hover {
+    transform: translateY(-5px);
+}
+
+
+/* AVIATION CATEGORIES */
+
+/* Categories Container */
+
+.aviation-categories {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+/* Individual Category Cards */
+
+.category-card {
+    flex: 1 1 250px;
+    max-width: 350px;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+
+    padding: 20px;
+}
+
+
+/* AVIATION FACTS */
+
+.fact-card {
+    max-width: 900px;
+    margin: 25px auto;
+    text-align: center;
+    background-color: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+
+/* AVIATION QUIZ */
+
+
+#quiz {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+
+    padding: 25px;
+    max-width: 900px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+
+
+/* CONTACT FORM */
+
+#contact {
+    text-align: center;
+}
+
+#contact form {
+    background-color: #1e293b;
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+/* Form Labels */
+
+#contact label {
+    color: #f8fafc;
+    display: block;
+    margin-bottom: 8px;
+}
+
+/* Form Input Fields */
+
+#contact input,
+#contact textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    background-color: #334155;
+    color: white;
+    border: 1px solid #64748b;
+    border-radius: 5px;
+}
+
+/* Input Placeholder Text */
+
+#contact input::placeholder,
+#contact textarea::placeholder {
+    color: #cbd5e1;
+}
+
+/* Input Focus Effect */
+
+#contact input:focus,
+#contact textarea:focus {
+    outline: 2px solid #60a5fa;
+    outline-offset: 2px
+}
+
+
+/* BUTTON STYLING */
+
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+button:focus-visible {
+    outline: 2px solid #93c5fd;
+    outline-offset: 3px;
+}
+
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    header,
+    main,
+    footer {
+        width: 94%;
+    }
+
+    .aircraft-container,
+    .aviation-categories {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .aircraft-card,
+    .category-card {
+        width: 100%;
+        max-width: 450px;
+    }
+}
+
